@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=ESC/P2 Printer Emulator
+Comment=Jalankan emulator ESC/P2 dan lihat hasil cetak
+Exec=/home/herijaya/proyek-publik/printer-emulator-esc-p2/run.sh
+Icon=printer
+Terminal=false
+Categories=Utility;
+StartupNotify=true
