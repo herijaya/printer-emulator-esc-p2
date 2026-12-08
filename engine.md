@@ -11,4 +11,3 @@ Hentikan service sekaligus nonaktifkan autostart:
 ```bash
 systemctl --user disable --now escp-image-printer.service
 ```
-
